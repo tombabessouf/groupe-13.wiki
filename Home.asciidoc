@@ -1,0 +1,20 @@
+Welcome to the groupe-13 wiki!
+#Bessou Fay Tomba 18B495FS form Banque import  Banque
+form Banque import  Banque
+class Compte(Banque):
+  def_int_(self,nom,adresse,solde):
+  Banque._init_(self,nom,adresse)
+     self.solde=3000000
+  def_str_(self):
+	client={}
+	reponse="oui"
+	While reponse="oui"
+	nom=input("quelle est le nom du client")
+	montant=input("quelle est le montant stocker par client")
+	client[nom]=banque()
+	client[nom].nom=nom
+	client[nom].solde=montant
+	reponse=(" voulez-vous continuer avec un autre utilisateur?oui/non\n")
+	print("les compte bancaire enregistrer sont:\n")
+	for client=initclient.valeur
+ return"compte:nom({}),adresse({}),solde({})".format(self.nom,self.adresse,self.solde)
